@@ -1,0 +1,159 @@
+:root {
+  --dobase-white: #ffffff;
+  --dobase-black: #000000;
+
+  --dobase-blue-50: #eef8ff;
+  --dobase-blue-100: #d9eeff;
+  --dobase-blue-200: #bce1ff;
+  --dobase-blue-300: #8ed0ff;
+  --dobase-blue-400: #59b4ff;
+  --dobase-blue-500: #429cff;
+  --dobase-blue-600: #1b74f5;
+  --dobase-blue-700: #145ee1;
+  --dobase-blue-800: #174bb6;
+  --dobase-blue-900: #19428f;
+  --dobase-blue: #429cff;
+
+  --dobase-green-50: #f1fcf3;
+  --dobase-green-100: #dff9e5;
+  --dobase-green-200: #c0f2cc;
+  --dobase-green-300: #8fe6a4;
+  --dobase-green-400: #57d175;
+  --dobase-green-500: #34c759;
+  --dobase-green-600: #22973f;
+  --dobase-green-700: #1e7735;
+  --dobase-green-800: #1d5e2e;
+  --dobase-green-900: #194e28;
+  --dobase-green: #34c759;
+
+  --dobase-pink-50: #fef1f9;
+  --dobase-pink-100: #fee5f6;
+  --dobase-pink-200: #fecced;
+  --dobase-pink-300: #ffa2df;
+  --dobase-pink-400: #fe68c6;
+  --dobase-pink-500: #eb2f96;
+  --dobase-pink-600: #d42a87;
+  --dobase-pink-700: #cb0b6f;
+  --dobase-pink-800: #a70d5b;
+  --dobase-pink-900: #8b104e;
+  --dobase-pink: #eb2f96;
+
+  --dobase-purple-50: #faf5ff;
+  --dobase-purple-100: #f4e9fe;
+  --dobase-purple-200: #ead6fe;
+  --dobase-purple-300: #dab6fc;
+  --dobase-purple-400: #c487f9;
+  --dobase-purple-500: #ab55f3;
+  --dobase-purple-600: #9937e6;
+  --dobase-purple-700: #8326ca;
+  --dobase-purple-800: #6f24a5;
+  --dobase-purple-900: #5b1e85;
+  --dobase-purple: #ab55f3;
+
+  --dobase-red-50: #fff1f2;
+  --dobase-red-100: #ffe1e3;
+  --dobase-red-200: #ffc8cb;
+  --dobase-red-300: #ffa1a6;
+  --dobase-red-400: #fe6b73;
+  --dobase-red-500: #f74e57;
+  --dobase-red-600: #e41e29;
+  --dobase-red-700: #c0151e;
+  --dobase-red-800: #9e161d;
+  --dobase-red-900: #83191f;
+  --dobase-red: #f74e57;
+
+  --dobase-yellow-50: #fffee7;
+  --dobase-yellow-100: #fffec1;
+  --dobase-yellow-200: #fff886;
+  --dobase-yellow-300: #ffec41;
+  --dobase-yellow-400: #ffdb0d;
+  --dobase-yellow-500: #ffcc00;
+  --dobase-yellow-600: #d19500;
+  --dobase-yellow-700: #a66a02;
+  --dobase-yellow-800: #89530a;
+  --dobase-yellow-900: #74430f;
+  --dobase-yellow: #ffcc00;
+
+  --dobase-gray-50: #faf9fa;
+  --dobase-gray-100: #f5f4f5;
+  --dobase-gray-200: #e7e4e6;
+  --dobase-gray-300: #d6d1d4;
+  --dobase-gray-400: #a69ba2;
+  --dobase-gray-500: #796b73;
+  --dobase-gray-600: #574d53;
+  --dobase-gray-700: #443b41;
+  --dobase-gray-800: #292427;
+  --dobase-gray-900: #1c171a;
+  --dobase-gray: #1c171a;
+
+  --dobase-orange-50: #fff4ed;
+  --dobase-orange-100: #ffe6d5;
+  --dobase-orange-200: #fecaaa;
+  --dobase-orange-300: #fea473;
+  --dobase-orange-400: #fc743b;
+  --dobase-orange-500: #fa541c;
+  --dobase-orange-600: #eb350b;
+  --dobase-orange-700: #c3240b;
+  --dobase-orange-800: #9b1e11;
+  --dobase-orange-900: #7c1c12;
+  --dobase-orange: #fa541c;
+
+  --dobase-disabled-opacity: 0.5;
+
+  --dobase-box-shadow-small: 0px 0px 5px 0px rgba(0, 0, 0, 0.02),
+    0px 2px 10px 0px rgba(0, 0, 0, 0.06), 0px 0px 1px 0px rgba(0, 0, 0, 0.3);
+  --dobase-box-shadow-medium: 0px 0px 15px 0px rgba(0, 0, 0, 0.03),
+    0px 2px 30px 0px rgba(0, 0, 0, 0.08), 0px 0px 1px 0px rgba(0, 0, 0, 0.3);
+  --dobase-box-shadow-large: 0px 0px 30px 0px rgba(0, 0, 0, 0.04),
+    0px 30px 60px 0px rgba(0, 0, 0, 0.12), 0px 0px 1px 0px rgba(0, 0, 0, 0.3);
+
+  --dobase-radius-none: 0px;
+  --dobase-radius-sm: 0.125rem;
+  --dobase-radius-default: 0.25rem;
+  --dobase-radius-md: 0.375rem;
+  --dobase-radius-lg: 0.5rem;
+  --dobase-radius-xl: 0.75rem;
+  --dobase-radius-2xl: 1rem;
+  --dobase-radius-3xl: 1.5rem;
+  --dobase-radius-full: 9999px;
+
+  --dobase-z-index-negative: -1;
+  --dobase-z-index-workbench: 0;
+  --dobase-z-index-default: 1;
+  --dobase-z-index-workbench-header: 10;
+  --dobase-z-index-modal: 100;
+  --dobase-z-index-modal-content: 101;
+  --dobase-z-index-dropdown: 1000;
+  --dobase-z-index-tooltip: 10000;
+  --dobase-z-index-notification: 100000;
+
+  --dobase-font-size-xxs: 0.625rem;
+  --dobase-font-size-xs: 0.75rem;
+  --dobase-font-size-sm: 0.875rem;
+  --dobase-font-size-base: 1rem;
+  --dobase-font-size-lg: 1.125rem;
+  --dobase-font-size-xl: 1.25rem;
+  --dobase-font-size-2xl: 1.5rem;
+  --dobase-font-size-3xl: 1.875rem;
+  --dobase-font-size-4xl: 2.25rem;
+  --dobase-font-size-5xl: 3rem;
+  --dobase-font-size-6xl: 3.75rem;
+  --dobase-font-size-7xl: 4.5rem;
+  --dobase-font-size-8xl: 6rem;
+  --dobase-font-size-9xl: 8rem;
+
+  --dobase-line-height-xxs: 1rem;
+  --dobase-line-height-xs: 1rem;
+  --dobase-line-height-sm: 1.25rem;
+  --dobase-line-height-base: 1.5rem;
+  --dobase-line-height-lg: 1.75rem;
+  --dobase-line-height-xl: 1.75rem;
+  --dobase-line-height-2xl: 2rem;
+  --dobase-line-height-3xl: 2.25rem;
+  --dobase-line-height-4xl: 2.5rem;
+  --dobase-line-height-5xl: 1;
+  --dobase-line-height-6xl: 1;
+  --dobase-line-height-7xl: 1;
+  --dobase-line-height-8xl: 1;
+  --dobase-line-height-9xl: 1;
+}

@@ -1,8 +1,21 @@
 @import "tailwindcss";
+@import "./styles/base-styles.scss";
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --size: 420px;
+    --thickness: 50px;
+    --label-dist: 36%;
+    --spin-duration: 10s;
+    --start-deg: 0deg;
+    --end-deg: 0deg;
+  }
+  
+  /* Dark theme */
+  [data-theme='dark'] {
+    --background: #171717;
+    --foreground: #ffffff
 }
 
 @theme inline {
@@ -12,15 +25,18 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes spinEaseOut {
+  from {
+    transform: rotate(var(--start-deg));
+  }
+
+  to {
+    transform: rotate(var(--end-deg));
+  }
 }
