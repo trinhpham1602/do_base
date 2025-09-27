@@ -1,16 +1,13 @@
-import { JobType, UserType } from "@/components/grid"
 import { create } from 'zustand'
-import userData from "../data/user.json";
-import jobData from "../data/job.json";
 
 type AppActionType = {
     initData: () => void,
-    addUsers: (users: UserType[]) => void
-    addJobs: (jobs: JobType[]) => void
+    addUsers: (users: []) => void
+    addJobs: (jobs: []) => void
 }
 type AppStoreType = {
-    users: UserType[]
-    jobs: JobType[]
+    users: []
+    jobs: []
 }
 
 export const useAppStore = create<AppStoreType & AppActionType>()((set) => {
@@ -22,9 +19,9 @@ export const useAppStore = create<AppStoreType & AppActionType>()((set) => {
             set((current) => { return { jobs: [...current.jobs, ...jobs] } })
         },
         initData: () => {
-            set(() => { return { users: userData, jobs: jobData } })
+            set(() => { return { users: [], jobs: [] } })
         },
-        users: userData,
-        jobs: jobData
+        users: [],
+        jobs: []
     }
 })
